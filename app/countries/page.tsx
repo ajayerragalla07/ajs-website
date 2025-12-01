@@ -1,14 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import type { Metadata } from "next";
 import { motion } from "framer-motion";
-
-export const metadata: Metadata = {
-    title: "Study Destinations — AJS Overseas Education Consultancy",
-    description: "Explore top study abroad destinations: USA, UK, Canada, Australia. Learn about top programs, universities, and why to study in each country.",
-    keywords: ["study in USA", "study in UK", "study in Canada", "study in Australia", "study abroad destinations", "international universities"],
-};
 
 export default function CountriesPage() {
     const countries = [

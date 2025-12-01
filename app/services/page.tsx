@@ -1,13 +1,6 @@
 "use client";
 
-import type { Metadata } from "next";
 import { motion } from "framer-motion";
-
-export const metadata: Metadata = {
-    title: "Our Services — AJS Overseas Education Consultancy",
-    description: "Comprehensive study abroad services: visa assistance, test preparation, university shortlisting, immigration guidance. Expert support for USA, UK, Canada, Australia.",
-    keywords: ["study abroad services", "visa assistance", "test preparation", "IELTS coaching", "university admission", "immigration guidance"],
-};
 
 export default function ServicesPage() {
     const services = [
